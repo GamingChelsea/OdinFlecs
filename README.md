@@ -1,5 +1,7 @@
 # OdinFlecs
 
+Docs https://gamingchelsea.github.io/OdinFlecs/
+
 A high-performance, archetype-based Entity Component System (ECS) written natively in **Odin**, deeply inspired by **Flecs** and designed with **C#-style naming conventions** (`PascalCase` for types, procedures, constants, and enum values; `camelCase` for struct fields and parameters).
 
 ## Features
